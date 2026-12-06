@@ -66,7 +66,7 @@
 
 Irvine Used Cars provides a free, static JSON API delivering up‑to‑date California vehicle sales and use tax rates by city and county. The service powers a web‑based calculator that shows combined tax percentages for any address in California, reflecting CDTFA rates effective October 1 2026. It is intended for developers, dealers, and private buyers needing accurate tax information without authentication or fees.
 
-**Areas:** Company · API · Tax · California · Vehicle
+**Areas:** Company · Tax · California · Vehicles · API
 
 ## Irvine Used Cars - California Vehicle Sales Tax Rates on APIs.io
 
@@ -96,25 +96,25 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 12.6** — emerging · rubric 0.30.0 · scored 2026-12-02
+**Kin Score 11.7** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 51.8 |
+| Discoverability | 42.9 |
 | Contract quality | 0.0 |
 | Contract governance | 0.0 |
 | Operational transparency | 4.8 |
 | Developer ergonomics | 11.9 |
 | Access clarity | 27.7 |
 
-**Agent readiness 3.0** — human-only
+**Agent readiness 0.0** — human-only
 
 | Agent-readiness dimension | Result |
 |---|---|
 | Spec Presence | — |
 | Agentic Access | — |
 | Reversibility Documented | — |
-| MCP Server | documented (partial credit) |
+| MCP Server | — |
 | Auth Clarity | — |
 | Idempotency | — |
 | Error Semantics | — |
