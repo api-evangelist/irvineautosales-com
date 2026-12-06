@@ -72,6 +72,10 @@ Irvine Used Cars provides a free, static JSON API delivering up‑to‑date Cali
 
 Everything profiled for Irvine Used Cars - California Vehicle Sales Tax Rates is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/irvineautosales-com/](https://apis.io/providers/irvineautosales-com/)** — or go straight to one of the APIs or properties below.
 
+### APIs (1)
+
+- [California Vehicle Sales Tax Rates API](https://apis.io/apis/irvineautosales-com/california-vehicle-sales-tax-rates-api/) — Provides a free static JSON API delivering up‑to‑date California vehicle sales and use tax rates by city and county.
+
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
@@ -81,6 +85,12 @@ Each property below is a page on APIs.io carrying the machine-readable artifact 
 Authentication, trust centre, and vulnerability disclosure.
 
 - [Irvine Used Cars - California Vehicle Sales Tax Rates Domain Security](https://apis.io/security/irvineautosales-com/irvineautosales-com-domain-security/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Irvine Used Cars - California Vehicle Sales Tax Rates Rate Limits](https://apis.io/rate-limits/irvineautosales-com/irvineautosales-com-rate-limits/)
 
 ## Where to find this API
 
